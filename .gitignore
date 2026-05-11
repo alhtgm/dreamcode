@@ -1,0 +1,4 @@
+.env
+.dreamcode_history
+__pycache__/
+*.pyc
